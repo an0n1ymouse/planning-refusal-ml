@@ -24,7 +24,7 @@ Pages: **Home** (dashboard with filters, KPIs, charts, map), **Data exploration*
 table) and **Predict** (one application or a CSV). With Docker: `docker build -t planning-refusals .` then
 `docker run -p 8501:8501 planning-refusals` (not yet test-built; the Docker daemon was not running when written).
 
-**Public link:** _add the deployed URL here after deploying (see Deployment)._
+**Public link:** <https://planning-refusal-register.streamlit.app/>
 
 ## Deployment (Streamlit Community Cloud)
 
