@@ -6,3 +6,6 @@ Thumbs.db
 desktop.ini
 ~$*
 models/tuned.joblib
+
+# local report folder, submitted separately (not part of the repository)
+report/
